@@ -105,10 +105,10 @@
 
         function genererEtAnalyser() {
             // 1. Récupération des valeurs saisies 
-            let min = parseInt(document.getElementById("note-min").value, 20);
-            let max = parseInt(document.getElementById("note-max").value, 20);
-            let randomTab = randomArrayOfIntFromInterval(nbreEleves, min, max);
-
+            
+            let min = parseInt(document.getElementById("note-min").value);
+            let max = parseInt(document.getElementById("note-max").value);
+        
             // 2. Génération du tableau de 25 notes aléatoires
             let notes = randomArrayOfIntFromInterval(NbreEleves, min, max);
             console.log("Notes générées :", notes);
