@@ -101,12 +101,12 @@
 
     <script type="text/javascript">
         // Nombre d'élèves de la classe
-        const nbreELEVES = 25;
+        const nbreEleves = 25;
 
         function genererEtAnalyser() {
             // 1. Récupération des valeurs saisies 
-            let min = parseInt(document.getElementById("note-min").value, 10);
-            let max = parseInt(document.getElementById("note-max").value, 10);
+            let min = parseInt(document.getElementById("note-min").value, 20);
+            let max = parseInt(document.getElementById("note-max").value, 20);
             let randomTab = randomArrayOfIntFromInterval(nbreEleves, min, max);
 
             // 2. Génération du tableau de 25 notes aléatoires
@@ -115,7 +115,7 @@
 
             // 3. Comptage des élèves ayant la moyenne ou plus
             
-                }
+                let compteur = 0;
             
 
             // 4. résultat
@@ -123,7 +123,7 @@
 
             );
         
-
+        }
     </script>
 
 </body>
